@@ -1,0 +1,10 @@
+.mobile-content-div {
+  @apply flex text-white items-center text-xl lg:hidden block;
+}
+
+.mobile-content-options-div {
+  @apply flex flex-col text-white;
+}
+.category-title-element-div {
+  @apply p-2;
+}

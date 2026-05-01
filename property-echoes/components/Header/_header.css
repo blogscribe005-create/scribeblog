@@ -1,0 +1,6 @@
+.header-div {
+  @apply flex flex-col bg-[#1a1a1a] sticky top-0 z-50;
+}
+.header-elements-div {
+  @apply flex w-full justify-between items-center h-[64px];
+}

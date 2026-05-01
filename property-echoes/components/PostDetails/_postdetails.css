@@ -1,0 +1,85 @@
+.post-details-title {
+  @apply text-[#1a1a1a] lg:text-5xl md:text-4xl text-2xl font-bold;
+}
+.content-heading {
+  @apply font-semibold text-[#1a1a1a];
+}
+.paragraph-align {
+  @apply py-1;
+}
+.post-image-align {
+  @apply rounded-none;
+}
+.content-align {
+  @apply text-start mt-5;
+}
+.category-element {
+  @apply font-bold text-[#4F6EF7] inline;
+}
+.content-space {
+  @apply mt-6;
+}
+.details-alignment {
+  @apply flex flex-col;
+}
+
+/* Paragraphs */
+p {
+  @apply mt-4 mb-4 leading-relaxed;
+}
+
+a {
+  @apply text-[#4F6EF7] hover:text-[#3A55D4] transition-colors duration-200 underline decoration-1 underline-offset-4 font-semibold;
+}
+
+.internal-link {
+  @apply text-[#4F6EF7] hover:text-[#3A55D4] underline decoration-1 underline-offset-4 font-semibold transition-colors duration-200;
+  background: linear-gradient(to bottom, transparent 60%, rgba(79,110,247,0.12) 60%);
+}
+
+h2 {
+  @apply mt-6 mb-3 text-2xl font-bold;
+}
+
+h3 {
+  @apply mt-5 mb-3 text-xl font-semibold;
+}
+
+ol,
+ul {
+  @apply mb-6 pl-6;
+}
+
+li {
+  @apply mb-2 text-[#3d3935];
+}
+
+blockquote {
+  @apply border-l-4 border-[#4F6EF7] pl-5 italic text-[#5a5550] bg-[#EEF1FE] py-3 my-6;
+}
+
+code {
+  @apply bg-[#f0ece6] p-1 rounded text-sm font-mono text-[#1a1a1a];
+}
+
+.content-align img {
+  @apply my-6;
+}
+
+/* Loft Calculator Page Specific Styles */
+.loft-calc-page h1 {
+  @apply mb-4;
+}
+
+.loft-calc-page .breadcrumb {
+  @apply mb-8;
+}
+
+.loft-calc-page ~ * h3 {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.loft-calc-page ~ * .text-primary-navy {
+  color: #6b7280;
+}

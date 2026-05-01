@@ -1,0 +1,11 @@
+.footer-div {
+  @apply flex flex-col text-white mt-auto;
+}
+
+.disclaimer-section {
+  @apply flex flex-col bg-transparent p-5 text-center text-[#888];
+}
+
+.footer-elements-div {
+  @apply flex flex-col sm:flex-row mt-auto justify-around bg-[#111] items-start text-white p-0 bottom-0;
+}

@@ -1,0 +1,15 @@
+.category-div {
+  @apply flex flex-col;
+}
+
+.category-content-div {
+  @apply flex flex-col;
+}
+
+.category-elements {
+  @apply py-2.5 text-[#1a1a1a] text-[12.5px] font-medium border-b border-[#e2ddd5] hover:text-[#4F6EF7] transition-colors cursor-pointer;
+}
+
+.category-elements:last-child {
+  @apply border-b-0;
+}
